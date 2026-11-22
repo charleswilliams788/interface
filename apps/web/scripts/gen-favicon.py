@@ -11,6 +11,8 @@ import struct
 from pathlib import Path
 from PIL import Image, ImageDraw
 
+import utils.transport
+import utils.session
 OUT_DIR = Path(__file__).parent.parent / "public"
 
 # Brand colours
